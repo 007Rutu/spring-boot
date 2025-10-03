@@ -12,6 +12,7 @@ import java.net.URI;
 import java.util.List;
 import java.util.stream.Collectors;
 
+//Added CORS configuration
 @RestController
 @RequestMapping("/api/todos")
 @CrossOrigin(origins = "http://localhost:3000")
